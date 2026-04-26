@@ -1,0 +1,32 @@
+{
+  "name": "Shave Barbershop",
+  "tagline": "Your neighborhood spot for classic cuts and modern style",
+  "about": "Welcome to Shave Barbershop, your friendly local spot right here in Saint Louis. We're more than just a haircut; we're a place to relax, catch up, and leave looking your best. Our barbers are passionate about their craft, offering everything from traditional trims to the latest trends. We believe in great service, good conversation, and making you feel right at home. Come on down and see what makes us a cut above the rest.",
+  "services": [
+    {
+      "name": "Men's Haircut",
+      "description": "Classic fades, tapers, and scissor cuts tailored to your style. Our barbers ensure a clean, sharp look every time."
+    },
+    {
+      "name": "Beard Trim & Shape",
+      "description": "Tame that beard! We offer detailed shaping and trimming to keep your facial hair looking its best and well-maintained."
+    },
+    {
+      "name": "Hot Towel Shave",
+      "description": "Experience ultimate relaxation with a traditional hot towel shave. We use premium products for a smooth, irritation-free finish."
+    }
+  ],
+  "phone": "+13143674283",
+  "address": "1912 Washington Avenue, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#069d2d",
+    "accent": "#70fa1a"
+  },
+  "recommended_domain": "shavebarbershop.us",
+  "template": "bold"
+}
